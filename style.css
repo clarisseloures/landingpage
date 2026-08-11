@@ -27,7 +27,7 @@ header {
 }
 #primeira-parte {
   padding: 15em;
-  background-image: url(/images/wallpaperprimeira.jpg);
+  background-image: url(./images/wallpaperprimeira.jpg);
   line-height: 60px;
   display: flex;
   h1 {
